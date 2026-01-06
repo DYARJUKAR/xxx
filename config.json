@@ -1,0 +1,29 @@
+{
+  "inbounds": [
+    {
+      "port": 8139,
+      "protocol": "shadowsocks",
+      "settings": {
+        "clients": [
+          {
+            "password": "YmZjM",
+            "level": 0
+          }
+        ],
+        "decryption": "none"
+      },
+      "streamSettings": {
+        "network": "ws",
+        "wsSettings": {
+          "path": "/TG-@exhxx"
+        }
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "protocol": "freedom",
+      "settings": {}
+    }
+  ]
+}
